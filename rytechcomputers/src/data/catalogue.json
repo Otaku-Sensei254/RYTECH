@@ -1,0 +1,1802 @@
+{
+  "categories": [
+    "Accessories",
+    "Desktops",
+    "Laptops",
+    "Monitors",
+    "Smartphones",
+    "Tablets"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "sku": "LAP-0001",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "ThinkPad E16 Gen 2",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "16.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 9,
+      "image": "https://shorturl.at/6ak9I"
+    },
+    {
+      "id": 2,
+      "sku": "LAP-0002",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "Envy x360 15",
+      "specs": {
+        "processor": "AMD Ryzen 7 8840HS",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Radeon 780M",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://shorturl.at/SOgTZ"
+    },
+    {
+      "id": 3,
+      "sku": "ACC-0003",
+      "category": "Accessories",
+      "make": "Dell",
+      "name": "WD22TB4 Dock",
+      "specs": {
+        "type": "Docking station",
+        "connectivity": "Thunderbolt 4"
+      },
+      "price": 38870,
+      "currency": "KSH",
+      "stock": 19,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 4,
+      "sku": "DES-0004",
+      "category": "Desktops",
+      "make": "Apple",
+      "name": "Mac mini (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "16 GB",
+        "storage": "256 GB SSD"
+      },
+      "price": 77870,
+      "currency": "KSH",
+      "stock": 6,
+      "image": "https://shorturl.at/Sic74"
+    },
+    {
+      "id": 5,
+      "sku": "TAB-0005",
+      "category": "Tablets",
+      "make": "Microsoft",
+      "name": "Surface Pro 11",
+      "specs": {
+        "processor": "Snapdragon X Plus",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "display": "13 in"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 13,
+      "image": "https://short.do/SWRy8b"
+    },
+    {
+      "id": 6,
+      "sku": "TAB-0006",
+      "category": "Tablets",
+      "make": "Samsung",
+      "name": "Galaxy Tab S9 FE",
+      "specs": {
+        "processor": "Exynos 1380",
+        "ram": "6 GB",
+        "storage": "128 GB",
+        "display": "10.9 in"
+      },
+      "price": 58370,
+      "currency": "KSH",
+      "stock": 21,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 7,
+      "sku": "LAP-0007",
+      "category": "Laptops",
+      "make": "Microsoft",
+      "name": "Surface Laptop 7 15",
+      "specs": {
+        "processor": "Snapdragon X Elite",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "15.0 in",
+        "graphics": "Adreno",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/XSsuF-"
+    },
+    {
+      "id": 8,
+      "sku": "ACC-0008",
+      "category": "Accessories",
+      "make": "Apple",
+      "name": "AirPods Pro 2",
+      "specs": {
+        "type": "Earbuds",
+        "connectivity": "Bluetooth 5.3"
+      },
+      "price": 32370,
+      "currency": "KSH",
+      "stock": 22,
+      "image": "https://short.do/mnxNLO"
+    },
+    {
+      "id": 9,
+      "sku": "TAB-0009",
+      "category": "Tablets",
+      "make": "Lenovo",
+      "name": "Tab P12",
+      "specs": {
+        "processor": "Dimensity 7050",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "12.7 in"
+      },
+      "price": 45370,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 10,
+      "sku": "LAP-0010",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Air 15 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "15.3 in",
+        "graphics": "Integrated 10-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 155870,
+      "currency": "KSH",
+      "stock": 4,
+      "image": "https://shorturl.at/TUmTO"
+    },
+    {
+      "id": 11,
+      "sku": "LAP-0011",
+      "category": "Laptops",
+      "make": "Microsoft",
+      "name": "Surface Laptop Studio 2",
+      "specs": {
+        "processor": "Intel Core i7-13700H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.4 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 259870,
+      "currency": "KSH",
+      "stock": 21,
+      "image": "https://short.do/XSsuF-"
+    },
+    {
+      "id": 12,
+      "sku": "LAP-0012",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Air 13 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "13.6 in",
+        "graphics": "Integrated 8-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 2,
+      "image": "https://shorturl.at/TUmTO"
+    },
+    {
+      "id": 13,
+      "sku": "SMA-0013",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy S25 Ultra",
+      "specs": {
+        "processor": "Snapdragon 8 Elite",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "6.9 in"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 28,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 14,
+      "sku": "TAB-0014",
+      "category": "Tablets",
+      "make": "Apple",
+      "name": "iPad Pro 11 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "display": "11 in"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/syic-D"
+    },
+    {
+      "id": 15,
+      "sku": "LAP-0015",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "Spectre x360 14",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 188370,
+      "currency": "KSH",
+      "stock": 10,
+      "image": "https://short.do/T9_tJM"
+    },
+    {
+      "id": 16,
+      "sku": "LAP-0016",
+      "category": "Laptops",
+      "make": "Acer",
+      "name": "Nitro V 15",
+      "specs": {
+        "processor": "Intel Core i5-13420H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 19,
+      "image": "https://short.do/uOms_t"
+    },
+    {
+      "id": 17,
+      "sku": "LAP-0017",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "Pavilion 15",
+      "specs": {
+        "processor": "Intel Core i5-1335U",
+        "ram": "8 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 84370,
+      "currency": "KSH",
+      "stock": 9,
+      "image": "https://short.do/eX2qvY"
+    },
+    {
+      "id": 18,
+      "sku": "LAP-0018",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "TUF Gaming A15",
+      "specs": {
+        "processor": "AMD Ryzen 7 7735HS",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 8,
+      "image": "https://short.do/vqJBa2"
+    },
+    {
+      "id": 19,
+      "sku": "TAB-0019",
+      "category": "Tablets",
+      "make": "Apple",
+      "name": "iPad mini (A17 Pro)",
+      "specs": {
+        "processor": "A17 Pro",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "8.3 in"
+      },
+      "price": 64870,
+      "currency": "KSH",
+      "stock": 24,
+      "image": "https://bit.ly/4DmxnE1"
+    },
+    {
+      "id": 20,
+      "sku": "TAB-0020",
+      "category": "Tablets",
+      "make": "Microsoft",
+      "name": "Surface Go 4",
+      "specs": {
+        "processor": "Intel N200",
+        "ram": "8 GB",
+        "storage": "64 GB",
+        "display": "10.5 in"
+      },
+      "price": 75270,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/-G2HgQ"
+    },
+    {
+      "id": 21,
+      "sku": "LAP-0021",
+      "category": "Laptops",
+      "make": "Acer",
+      "name": "Aspire 5 15",
+      "specs": {
+        "processor": "Intel Core i5-1335U",
+        "ram": "8 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 75270,
+      "currency": "KSH",
+      "stock": 19,
+      "image": "https://short.do/Mx-UKq"
+    },
+    {
+      "id": 22,
+      "sku": "LAP-0022",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Air 13 (M3)",
+      "specs": {
+        "processor": "Apple M3",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "13.6 in",
+        "graphics": "Integrated 8-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 28,
+      "image": "https://shorturl.at/TUmTO"
+    },
+    {
+      "id": 23,
+      "sku": "LAP-0023",
+      "category": "Laptops",
+      "make": "MSI",
+      "name": "Katana 15",
+      "specs": {
+        "processor": "Intel Core i7-13620H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 19,
+      "image": "https://short.do/xG7Yjw"
+    },
+    {
+      "id": 24,
+      "sku": "LAP-0024",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "Legion Pro 5i 16",
+      "specs": {
+        "processor": "Intel Core i7-14700HX",
+        "ram": "32 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "RTX 4070",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 220870,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 25,
+      "sku": "LAP-0025",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Inspiron 16 5640",
+      "specs": {
+        "processor": "Intel Core 7 150U",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 14,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 26,
+      "sku": "LAP-0026",
+      "category": "Laptops",
+      "make": "Acer",
+      "name": "Predator Helios Neo 16",
+      "specs": {
+        "processor": "Intel Core i7-14700HX",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 22,
+      "image": "https://short.do/Mx-UKq"
+    },
+    {
+      "id": 27,
+      "sku": "LAP-0027",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "XPS 14 9440",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.5 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 220870,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://short.do/AhZ3ol"
+    },
+    {
+      "id": 28,
+      "sku": "LAP-0028",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "ThinkPad T14 Gen 5",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 6,
+      "image": "https://shorturl.at/6ak9I"
+    },
+    {
+      "id": 29,
+      "sku": "LAP-0029",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Latitude 7450",
+      "specs": {
+        "processor": "Intel Core Ultra 7 165U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 214370,
+      "currency": "KSH",
+      "stock": 9,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 30,
+      "sku": "ACC-0030",
+      "category": "Accessories",
+      "make": "Apple",
+      "name": "Magic Mouse",
+      "specs": {
+        "type": "Mouse",
+        "connectivity": "Bluetooth"
+      },
+      "price": 10270,
+      "currency": "KSH",
+      "stock": 22,
+      "image": "https://short.do/vaNRDa"
+    },
+    {
+      "id": 31,
+      "sku": "SMA-0031",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy Z Flip6",
+      "specs": {
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "6.7 in"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 6,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 32,
+      "sku": "SMA-0032",
+      "category": "Smartphones",
+      "make": "Google",
+      "name": "Pixel 8a",
+      "specs": {
+        "processor": "Tensor G3",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.1 in"
+      },
+      "price": 64870,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://short.do/kSFPR_"
+    },
+    {
+      "id": 33,
+      "sku": "LAP-0033",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "ROG Zephyrus G14",
+      "specs": {
+        "processor": "AMD Ryzen 9 8945HS",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 207870,
+      "currency": "KSH",
+      "stock": 18,
+      "image": "https://short.do/HgPnDD"
+    },
+    {
+      "id": 34,
+      "sku": "SMA-0034",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 16e",
+      "specs": {
+        "processor": "A18",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.1 in"
+      },
+      "price": 77870,
+      "currency": "KSH",
+      "stock": 14,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 35,
+      "sku": "DES-0035",
+      "category": "Desktops",
+      "make": "Lenovo",
+      "name": "ThinkCentre M70q Gen 5",
+      "specs": {
+        "processor": "Intel Core i5-14400T",
+        "ram": "16 GB",
+        "storage": "512 GB SSD"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 25,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 36,
+      "sku": "ACC-0036",
+      "category": "Accessories",
+      "make": "Sony",
+      "name": "WH-1000XM5",
+      "specs": {
+        "type": "Headphones",
+        "connectivity": "Bluetooth 5.2"
+      },
+      "price": 51870,
+      "currency": "KSH",
+      "stock": 2,
+      "image": "https://bit.ly/3Yd26Dt"
+    },
+    {
+      "id": 37,
+      "sku": "SMA-0037",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy A55 5G",
+      "specs": {
+        "processor": "Exynos 1480",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.6 in"
+      },
+      "price": 58370,
+      "currency": "KSH",
+      "stock": 23,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 38,
+      "sku": "MON-0038",
+      "category": "Monitors",
+      "make": "Samsung",
+      "name": "Odyssey G5 32",
+      "specs": {
+        "display": "32 in",
+        "resolution": "2560x1440",
+        "panel": "VA",
+        "refreshRate": "165 Hz"
+      },
+      "price": 38870,
+      "currency": "KSH",
+      "stock": 26,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 39,
+      "sku": "SMA-0039",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 16 Plus",
+      "specs": {
+        "processor": "A18",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.7 in"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 4,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 40,
+      "sku": "LAP-0040",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "OMEN 16",
+      "specs": {
+        "processor": "Intel Core i7-14700HX",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "16.1 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 181870,
+      "currency": "KSH",
+      "stock": 7,
+      "image": "https://short.do/SHBDej"
+    },
+    {
+      "id": 41,
+      "sku": "LAP-0041",
+      "category": "Laptops",
+      "make": "Microsoft",
+      "name": "Surface Laptop 7 13.8",
+      "specs": {
+        "processor": "Snapdragon X Plus",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "13.8 in",
+        "graphics": "Adreno",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 26,
+      "image": "https://short.do/XSsuF-"
+    },
+    {
+      "id": 42,
+      "sku": "DES-0042",
+      "category": "Desktops",
+      "make": "HP",
+      "name": "Elite Mini 800 G9",
+      "specs": {
+        "processor": "Intel Core i7-13700T",
+        "ram": "16 GB",
+        "storage": "512 GB SSD"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://short.do/NqfSnP"
+    },
+    {
+      "id": 43,
+      "sku": "LAP-0043",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "Yoga 9i 14",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 188370,
+      "currency": "KSH",
+      "stock": 3,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 44,
+      "sku": "SMA-0044",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 15",
+      "specs": {
+        "processor": "A16 Bionic",
+        "ram": "6 GB",
+        "storage": "128 GB",
+        "display": "6.1 in"
+      },
+      "price": 90870,
+      "currency": "KSH",
+      "stock": 11,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 45,
+      "sku": "LAP-0045",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "ThinkPad X1 Carbon Gen 12",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 220870,
+      "currency": "KSH",
+      "stock": 26,
+      "image": "https://shorturl.at/6ak9I"
+    },
+    {
+      "id": 46,
+      "sku": "LAP-0046",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Inspiron 15 3530",
+      "specs": {
+        "processor": "Intel Core i5-1334U",
+        "ram": "8 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 71370,
+      "currency": "KSH",
+      "stock": 2,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 47,
+      "sku": "SMA-0047",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy S25",
+      "specs": {
+        "processor": "Snapdragon 8 Elite",
+        "ram": "12 GB",
+        "storage": "128 GB",
+        "display": "6.2 in"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 28,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 48,
+      "sku": "LAP-0048",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Air 15 (M3)",
+      "specs": {
+        "processor": "Apple M3",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "15.3 in",
+        "graphics": "Integrated 10-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://shorturl.at/TUmTO"
+    },
+    {
+      "id": 49,
+      "sku": "SMA-0049",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 16 Pro",
+      "specs": {
+        "processor": "A18 Pro",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.3 in"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 10,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 50,
+      "sku": "DES-0050",
+      "category": "Desktops",
+      "make": "Dell",
+      "name": "OptiPlex 7020 Micro",
+      "specs": {
+        "processor": "Intel Core i5-14500T",
+        "ram": "16 GB",
+        "storage": "512 GB SSD"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 51,
+      "sku": "LAP-0051",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "ExpertBook B5",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 155870,
+      "currency": "KSH",
+      "stock": 21,
+      "image": "https://short.do/30dE5X"
+    },
+    {
+      "id": 52,
+      "sku": "SMA-0052",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy S25+",
+      "specs": {
+        "processor": "Snapdragon 8 Elite",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "6.7 in"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 25,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 53,
+      "sku": "SMA-0053",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 16",
+      "specs": {
+        "processor": "A18",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "6.1 in"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 30,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 54,
+      "sku": "LAP-0054",
+      "category": "Laptops",
+      "make": "Microsoft",
+      "name": "Surface Laptop Go 3",
+      "specs": {
+        "processor": "Intel Core i5-1235U",
+        "ram": "8 GB",
+        "storage": "256 GB SSD",
+        "display": "12.4 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 14,
+      "image": "https://short.do/XSsuF-"
+    },
+    {
+      "id": 55,
+      "sku": "MON-0055",
+      "category": "Monitors",
+      "make": "Apple",
+      "name": "Studio Display",
+      "specs": {
+        "display": "27 in",
+        "resolution": "5120x2880",
+        "panel": "IPS",
+        "refreshRate": "60 Hz"
+      },
+      "price": 207870,
+      "currency": "KSH",
+      "stock": 24,
+      "image": "https://bit.ly/4gAJx2l"
+    },
+    {
+      "id": 56,
+      "sku": "LAP-0056",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "Zenbook 14 OLED",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 27,
+      "image": "https://short.do/Gosed-"
+    },
+    {
+      "id": 57,
+      "sku": "LAP-0057",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "IdeaPad Slim 5 14",
+      "specs": {
+        "processor": "AMD Ryzen 7 8845HS",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Radeon 780M",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 97370,
+      "currency": "KSH",
+      "stock": 15,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 58,
+      "sku": "SMA-0058",
+      "category": "Smartphones",
+      "make": "Google",
+      "name": "Pixel 9 Pro",
+      "specs": {
+        "processor": "Tensor G4",
+        "ram": "16 GB",
+        "storage": "128 GB",
+        "display": "6.3 in"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 14,
+      "image": "https://short.do/kSFPR_"
+    },
+    {
+      "id": 59,
+      "sku": "SMA-0059",
+      "category": "Smartphones",
+      "make": "Xiaomi",
+      "name": "14",
+      "specs": {
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "6.36 in"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 25,
+      "image": "https://short.do/EKQawz"
+    },
+    {
+      "id": 60,
+      "sku": "TAB-0060",
+      "category": "Tablets",
+      "make": "Samsung",
+      "name": "Galaxy Tab S10 Ultra",
+      "specs": {
+        "processor": "Dimensity 9300+",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "14.6 in"
+      },
+      "price": 155870,
+      "currency": "KSH",
+      "stock": 27,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 61,
+      "sku": "LAP-0061",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "ROG Strix G16",
+      "specs": {
+        "processor": "Intel Core i7-13650HX",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 194870,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://short.do/HgPnDD"
+    },
+    {
+      "id": 62,
+      "sku": "LAP-0062",
+      "category": "Laptops",
+      "make": "MSI",
+      "name": "Prestige 14 AI Evo",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 16,
+      "image": "https://short.do/TRPqRb"
+    },
+    {
+      "id": 63,
+      "sku": "LAP-0063",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "Yoga Slim 7x",
+      "specs": {
+        "processor": "Snapdragon X Elite",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.5 in",
+        "graphics": "Adreno",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 155870,
+      "currency": "KSH",
+      "stock": 6,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 64,
+      "sku": "LAP-0064",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "LOQ 15",
+      "specs": {
+        "processor": "Intel Core i5-13450HX",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 30,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 65,
+      "sku": "TAB-0065",
+      "category": "Tablets",
+      "make": "Apple",
+      "name": "iPad Air 11 (M2)",
+      "specs": {
+        "processor": "Apple M2",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "display": "11 in"
+      },
+      "price": 77870,
+      "currency": "KSH",
+      "stock": 13,
+      "image": "https://short.do/_S1Ca0"
+    },
+    {
+      "id": 66,
+      "sku": "LAP-0066",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Alienware m16 R2",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "RTX 4070",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 207870,
+      "currency": "KSH",
+      "stock": 5,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 67,
+      "sku": "ACC-0067",
+      "category": "Accessories",
+      "make": "Logitech",
+      "name": "MX Master 3S",
+      "specs": {
+        "type": "Mouse",
+        "connectivity": "Bluetooth, USB receiver"
+      },
+      "price": 12870,
+      "currency": "KSH",
+      "stock": 3,
+      "image": "https://short.do/wytJ7o"
+    },
+    {
+      "id": 68,
+      "sku": "LAP-0068",
+      "category": "Laptops",
+      "make": "Lenovo",
+      "name": "IdeaPad Slim 3 15",
+      "specs": {
+        "processor": "AMD Ryzen 5 7520U",
+        "ram": "8 GB",
+        "storage": "256 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 64870,
+      "currency": "KSH",
+      "stock": 6,
+      "image": "https://short.do/qdIRtq"
+    },
+    {
+      "id": 69,
+      "sku": "LAP-0069",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Precision 5690",
+      "specs": {
+        "processor": "Intel Core Ultra 7 165H",
+        "ram": "32 GB",
+        "storage": "1 TB SSD",
+        "display": "16.0 in",
+        "graphics": "RTX 2000 Ada",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 350870,
+      "currency": "KSH",
+      "stock": 17,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 70,
+      "sku": "LAP-0070",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Pro 14 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.2 in",
+        "graphics": "Integrated 10-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 207870,
+      "currency": "KSH",
+      "stock": 8,
+      "image": "https://shorturl.at/SpFFL"
+    },
+    {
+      "id": 71,
+      "sku": "MON-0071",
+      "category": "Monitors",
+      "make": "LG",
+      "name": "27GP850-B",
+      "specs": {
+        "display": "27 in",
+        "resolution": "2560x1440",
+        "panel": "Nano IPS",
+        "refreshRate": "165 Hz"
+      },
+      "price": 45370,
+      "currency": "KSH",
+      "stock": 10,
+      "image": "https://short.do/OoO4PW"
+    },
+    {
+      "id": 72,
+      "sku": "ACC-0072",
+      "category": "Accessories",
+      "make": "Apple",
+      "name": "Watch Series 10",
+      "specs": {
+        "type": "Smartwatch",
+        "connectivity": "Bluetooth, Wi-Fi"
+      },
+      "price": 51870,
+      "currency": "KSH",
+      "stock": 23,
+      "image": "https://short.do/tZQfUL"
+    },
+    {
+      "id": 73,
+      "sku": "ACC-0073",
+      "category": "Accessories",
+      "make": "Logitech",
+      "name": "MX Keys S",
+      "specs": {
+        "type": "Keyboard",
+        "connectivity": "Bluetooth, USB receiver"
+      },
+      "price": 14170,
+      "currency": "KSH",
+      "stock": 15,
+      "image": "https://bit.ly/4g3NlZQ"
+    },
+    {
+      "id": 74,
+      "sku": "TAB-0074",
+      "category": "Tablets",
+      "make": "Apple",
+      "name": "iPad (A16)",
+      "specs": {
+        "processor": "A16",
+        "ram": "6 GB",
+        "storage": "128 GB",
+        "display": "11 in"
+      },
+      "price": 45370,
+      "currency": "KSH",
+      "stock": 26,
+      "image": "https://short.do/859ij4"
+    },
+    {
+      "id": 75,
+      "sku": "LAP-0075",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "ProBook 450 G10",
+      "specs": {
+        "processor": "Intel Core i5-1335U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 22,
+      "image": "https://short.do/3Azk3Q"
+    },
+    {
+      "id": 76,
+      "sku": "LAP-0076",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Latitude 5450",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125U",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 162370,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 77,
+      "sku": "SMA-0077",
+      "category": "Smartphones",
+      "make": "Google",
+      "name": "Pixel 9 Pro XL",
+      "specs": {
+        "processor": "Tensor G4",
+        "ram": "16 GB",
+        "storage": "128 GB",
+        "display": "6.8 in"
+      },
+      "price": 142870,
+      "currency": "KSH",
+      "stock": 11,
+      "image": "https://short.do/kSFPR_"
+    },
+    {
+      "id": 78,
+      "sku": "MON-0078",
+      "category": "Monitors",
+      "make": "Dell",
+      "name": "UltraSharp U2724D",
+      "specs": {
+        "display": "27 in",
+        "resolution": "2560x1440",
+        "panel": "IPS Black",
+        "refreshRate": "120 Hz"
+      },
+      "price": 49270,
+      "currency": "KSH",
+      "stock": 15,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 79,
+      "sku": "LAP-0079",
+      "category": "Laptops",
+      "make": "LG",
+      "name": "gram 17",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "17.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 207870,
+      "currency": "KSH",
+      "stock": 18,
+      "image": "https://short.do/FMwXJP"
+    },
+    {
+      "id": 80,
+      "sku": "SMA-0080",
+      "category": "Smartphones",
+      "make": "OnePlus",
+      "name": "13",
+      "specs": {
+        "processor": "Snapdragon 8 Elite",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "6.82 in"
+      },
+      "price": 116870,
+      "currency": "KSH",
+      "stock": 28,
+      "image": "https://short.do/zQBeGH"
+    },
+    {
+      "id": 81,
+      "sku": "DES-0081",
+      "category": "Desktops",
+      "make": "Apple",
+      "name": "Mac Studio (M4 Max)",
+      "specs": {
+        "processor": "Apple M4 Max",
+        "ram": "36 GB",
+        "storage": "512 GB SSD"
+      },
+      "price": 259870,
+      "currency": "KSH",
+      "stock": 14,
+      "image": "https://short.do/UIn6NC"
+    },
+    {
+      "id": 82,
+      "sku": "LAP-0082",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "Victus 15",
+      "specs": {
+        "processor": "AMD Ryzen 5 8645HS",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 110370,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://short.do/gtS5nc"
+    },
+    {
+      "id": 83,
+      "sku": "LAP-0083",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Pro 16 (M4 Max)",
+      "specs": {
+        "processor": "Apple M4 Max",
+        "ram": "36 GB",
+        "storage": "1 TB SSD",
+        "display": "16.2 in",
+        "graphics": "Integrated 32-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 454870,
+      "currency": "KSH",
+      "stock": 13,
+      "image": "https://shorturl.at/SpFFL"
+    },
+    {
+      "id": 84,
+      "sku": "LAP-0084",
+      "category": "Laptops",
+      "make": "Samsung",
+      "name": "Galaxy Book4 Pro 14",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 188370,
+      "currency": "KSH",
+      "stock": 19,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 85,
+      "sku": "SMA-0085",
+      "category": "Smartphones",
+      "make": "Apple",
+      "name": "iPhone 16 Pro Max",
+      "specs": {
+        "processor": "A18 Pro",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "display": "6.9 in"
+      },
+      "price": 155870,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://short.do/OGPM9A"
+    },
+    {
+      "id": 86,
+      "sku": "LAP-0086",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "XPS 16 9640",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "16.3 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 246870,
+      "currency": "KSH",
+      "stock": 15,
+      "image": "https://short.do/AhZ3ol"
+    },
+    {
+      "id": 87,
+      "sku": "LAP-0087",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Air 13 (M2)",
+      "specs": {
+        "processor": "Apple M2",
+        "ram": "16 GB",
+        "storage": "256 GB SSD",
+        "display": "13.6 in",
+        "graphics": "Integrated 8-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 20,
+      "image": "https://shorturl.at/TUmTO"
+    },
+    {
+      "id": 88,
+      "sku": "LAP-0088",
+      "category": "Laptops",
+      "make": "HP",
+      "name": "EliteBook 840 G11",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125U",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11 Pro"
+      },
+      "price": 181870,
+      "currency": "KSH",
+      "stock": 9,
+      "image": "https://short.do/3Azk3Q"
+    },
+    {
+      "id": 89,
+      "sku": "SMA-0089",
+      "category": "Smartphones",
+      "make": "Samsung",
+      "name": "Galaxy Z Fold6",
+      "specs": {
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "display": "7.6 in"
+      },
+      "price": 246870,
+      "currency": "KSH",
+      "stock": 30,
+      "image": "https://short.do/XCLd3d"
+    },
+    {
+      "id": 90,
+      "sku": "LAP-0090",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Pro 16 (M4 Pro)",
+      "specs": {
+        "processor": "Apple M4 Pro",
+        "ram": "24 GB",
+        "storage": "512 GB SSD",
+        "display": "16.2 in",
+        "graphics": "Integrated 16-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 324870,
+      "currency": "KSH",
+      "stock": 12,
+      "image": "https://shorturl.at/SpFFL"
+    },
+    {
+      "id": 91,
+      "sku": "TAB-0091",
+      "category": "Tablets",
+      "make": "Apple",
+      "name": "iPad Pro 13 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "display": "13 in"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 23,
+      "image": "https://short.do/syic-D"
+    },
+    {
+      "id": 92,
+      "sku": "LAP-0092",
+      "category": "Laptops",
+      "make": "Acer",
+      "name": "Swift Go 14",
+      "specs": {
+        "processor": "Intel Core Ultra 5 125H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 2,
+      "image": "https://short.do/Mx-UKq"
+    },
+    {
+      "id": 93,
+      "sku": "LAP-0093",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "Inspiron 14 5440",
+      "specs": {
+        "processor": "Intel Core 5 120U",
+        "ram": "8 GB",
+        "storage": "512 GB SSD",
+        "display": "14.0 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 90870,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 94,
+      "sku": "SMA-0094",
+      "category": "Smartphones",
+      "make": "Google",
+      "name": "Pixel 9",
+      "specs": {
+        "processor": "Tensor G4",
+        "ram": "12 GB",
+        "storage": "128 GB",
+        "display": "6.3 in"
+      },
+      "price": 103870,
+      "currency": "KSH",
+      "stock": 10,
+      "image": "https://short.do/kSFPR_"
+    },
+    {
+      "id": 95,
+      "sku": "LAP-0095",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "XPS 13 9340",
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "13.4 in",
+        "graphics": "Intel Arc",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 21,
+      "image": "https://short.do/AhZ3ol"
+    },
+    {
+      "id": 96,
+      "sku": "LAP-0096",
+      "category": "Laptops",
+      "make": "Apple",
+      "name": "MacBook Pro 14 (M4 Pro)",
+      "specs": {
+        "processor": "Apple M4 Pro",
+        "ram": "24 GB",
+        "storage": "512 GB SSD",
+        "display": "14.2 in",
+        "graphics": "Integrated 16-core",
+        "operatingSystem": "macOS"
+      },
+      "price": 259870,
+      "currency": "KSH",
+      "stock": 23,
+      "image": "https://shorturl.at/SpFFL"
+    },
+    {
+      "id": 97,
+      "sku": "DES-0097",
+      "category": "Desktops",
+      "make": "Apple",
+      "name": "iMac 24 (M4)",
+      "specs": {
+        "processor": "Apple M4",
+        "ram": "16 GB",
+        "storage": "256 GB SSD"
+      },
+      "price": 168870,
+      "currency": "KSH",
+      "stock": 24,
+      "image": "https://short.do/y1V_cE"
+    },
+    {
+      "id": 98,
+      "sku": "LAP-0098",
+      "category": "Laptops",
+      "make": "Razer",
+      "name": "Blade 14",
+      "specs": {
+        "processor": "AMD Ryzen 9 8945HS",
+        "ram": "16 GB",
+        "storage": "1 TB SSD",
+        "display": "14.0 in",
+        "graphics": "RTX 4060",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 285870,
+      "currency": "KSH",
+      "stock": 7,
+      "image": "https://short.do/1BpzzA"
+    },
+    {
+      "id": 99,
+      "sku": "LAP-0099",
+      "category": "Laptops",
+      "make": "Dell",
+      "name": "G15 5530",
+      "specs": {
+        "processor": "Intel Core i7-13650HX",
+        "ram": "16 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "RTX 4050",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 129870,
+      "currency": "KSH",
+      "stock": 24,
+      "image": "https://short.do/bO9iBK"
+    },
+    {
+      "id": 100,
+      "sku": "LAP-0100",
+      "category": "Laptops",
+      "make": "ASUS",
+      "name": "Vivobook 15",
+      "specs": {
+        "processor": "Intel Core i5-1335U",
+        "ram": "8 GB",
+        "storage": "512 GB SSD",
+        "display": "15.6 in",
+        "graphics": "Integrated",
+        "operatingSystem": "Windows 11"
+      },
+      "price": 68770,
+      "currency": "KSH",
+      "stock": 29,
+      "image": "https://short.do/XN2uhB"
+    }
+  ]
+}
