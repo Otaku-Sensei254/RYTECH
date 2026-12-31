@@ -4,11 +4,14 @@ import BrandLogo from './components/BrandLogo.jsx'
 import PageLoader from './components/PageLoader.jsx'
 import { ScrollProgressBar } from './components/Reveal.jsx'
 import SearchBar from './components/SearchBar.jsx'
+import MobileSearchOverlay from './components/MobileSearchOverlay.jsx'
 import CartModal from './components/CartModal.jsx'
+import { FaInstagram } from 'react-icons/fa6'
 import { BagIcon, UserIcon, MenuIcon, CloseIcon } from './components/Icons.jsx'
 import Home from './pages/Home.jsx'
 import ViewItem from './pages/ViewItem.jsx'
 import Checkout from './pages/Checkout.jsx'
+import { products } from './data/catalogue.js'
 
 const NAV_ITEMS = [
   { id: 'store', label: 'Store' },
@@ -116,10 +119,13 @@ function App() {
 
   const handleSearch = (value) => {
     setSearchQuery(value)
-    if (page !== 'home') {
-      setPage('home')
-      setViewProductId(null)
-    }
+  }
+
+  const handleSelectProduct = (id) => {
+    setMobileMenuOpen(false)
+    setPage('view')
+    setViewProductId(id)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   const handleSearchSubmit = (value) => {
@@ -218,8 +224,10 @@ function App() {
             <div className="header-search-wrap">
               <SearchBar
                 value={searchQuery}
+                products={products}
                 onSearch={handleSearch}
                 onSubmit={handleSearchSubmit}
+                onSelectProduct={handleSelectProduct}
                 placeholder="Search products..."
               />
             </div>
@@ -270,8 +278,10 @@ function App() {
           <div className="mobile-nav-drawer">
             <SearchBar
               value={searchQuery}
+              products={products}
               onSearch={handleSearch}
               onSubmit={handleSearchSubmit}
+              onSelectProduct={handleSelectProduct}
               placeholder="Search products..."
             />
             <nav className="mobile-nav-links" aria-label="Mobile navigation">
@@ -314,7 +324,19 @@ function App() {
             <button type="button" onClick={() => handleNavClick('new-arrivals')}>New Arrivals</button>
             <button type="button" onClick={() => handleNavClick('support')}>Support</button>
           </div>
-          <p className="footer-meta">&copy; {new Date().getFullYear()} RYTECH Computers</p>
+          <div className="footer-right">
+            <a
+              href="https://www.instagram.com/rytech_computer/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              aria-label="Follow RYTECH Computers on Instagram"
+              title="Instagram (@rytech_computer)"
+            >
+              <FaInstagram size={18} aria-hidden="true" />
+            </a>
+            <p className="footer-meta">&copy; {new Date().getFullYear()} RYTECH Computers</p>
+          </div>
         </div>
       </footer>
 
@@ -325,6 +347,28 @@ function App() {
         onRemove={updateQty}
         onCheckout={handleCheckout}
       />
+
+      <MobileSearchOverlay
+        value={searchQuery}
+        products={products}
+        onSearch={handleSearch}
+        onSubmit={handleSearchSubmit}
+        onSelectProduct={handleSelectProduct}
+        hidden={cartOpen || mobileMenuOpen || !appReady}
+      />
+
+      {!cartOpen && appReady && (
+        <a
+          href="https://www.instagram.com/rytech_computer/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="instagram-fab"
+          aria-label="Visit @rytech_computer on Instagram"
+          title="Instagram (@rytech_computer)"
+        >
+          <FaInstagram size={24} aria-hidden="true" />
+        </a>
+      )}
     </div>
   )
 }
